@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HelpNow — Fire Service</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>HelpNow - Fire Service</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="police.html">Police</a>
+      <a href="ambulance.html">Ambulance</a>
+    </nav>
+  </header>
+
+
+
+  <section id="fire">
+    <h2>Fire Service Contacts</h2>
+    <div class="contact-card">
+      <h3>City Fire Station</h3>
+      <button class="number" data-number="101">101</button>
+    </div>
+    <div class="contact-card">
+      <h3>Fire Emergency Helpline</h3>
+      <button class="number" data-number="108">108</button>
+    </div>
+    <div class="contact-card">
+      <h3>Industrial Fire Rescue</h3>
+      <button class="number" data-number="110">110</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<section id="map" style="max-width:900px; margin:20px auto; border-radius:12px; overflow:hidden;">
+  <h2>Nearby Fire Stations</h2>
+  <iframe
+    src="https://www.google.com/maps?q=fire+stations+near+me&output=embed"
+    width="100%" height="400" style="border:0;" allowfullscreen loading="lazy">
+  </iframe>
+</section>

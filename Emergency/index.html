@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HelpNow — Emergency Help Portal</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous"
+  />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>HelpNow</h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#contacts">Emergency Contacts</a>
+      <a href="#tips">Safety Tips</a>
+      <a href="#feedback">Feedback</a>
+      <a href="#map">Map</a>
+    </nav>
+  </header>
+
+  <!-- Emergency Alert Modal -->
+  <div id="alertModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Emergency Alert</h2>
+      <p>Call one of the emergency services:</p>
+      <button class="number" data-number="100">Police: 100</button>
+      <button class="number" data-number="102">Ambulance: 102</button>
+      <button class="number" data-number="101">Fire Service: 101</button>
+      <p id="locationText"></p>
+    </div>
+  </div>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>Choose a Service</h2>
+    <div class="service-cards">
+      <a href="police.html" class="service-card">
+        <i class="fa-solid fa-shield-halved fa-2x"></i>
+        <h3>Police</h3>
+        <p>Get police contacts quickly</p>
+      </a>
+      <a href="ambulance.html" class="service-card">
+        <i class="fa-solid fa-ambulance fa-2x"></i>
+        <h3>Ambulance</h3>
+        <p>Call nearest ambulance</p>
+      </a>
+      <a href="fire.html" class="service-card">
+        <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
+        <h3>Fire Service</h3>
+        <p>Reach fire emergency fast</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h2>Quick. Clear. Life-saving.</h2>
+    <p>
+      Find key emergency numbers and safety tips fast. Press the alert button in
+      an emergency.
+    </p>
+    <button id="alertBtn">EMERGENCY ALERT</button>
+  </section>
+
+  <!-- Emergency Contacts Section -->
+  <section id="contacts">
+    <h2>Emergency Contacts</h2>
+    <div class="contact-card fade-in">
+      <h3><i class="fa-solid fa-ambulance"></i> Ambulance</h3>
+      <button class="number" data-number="102">
+        <i class="fa-solid fa-phone"></i> 102
+      </button>
+    </div>
+    <div class="contact-card fade-in">
+      <h3><i class="fa-solid fa-shield-halved"></i> Police</h3>
+      <button class="number" data-number="100">
+        <i class="fa-solid fa-phone"></i> 100
+      </button>
+    </div>
+    <div class="contact-card fade-in">
+      <h3><i class="fa-solid fa-fire-flame-curved"></i> Fire Service</h3>
+      <button class="number" data-number="101">
+        <i class="fa-solid fa-phone"></i> 101
+      </button>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section id="map">
+    <h2>Nearby Hospitals</h2>
+    <iframe
+      src="https://www.google.com/maps?q=hospitals+near+me&output=embed"
+      width="100%"
+      height="400"
+      style="border: 0; border-radius: 12px;"
+      allowfullscreen
+      loading="lazy"
+    ></iframe>
+  </section>
+
+  <!-- Safety Tips Section -->
+  <section id="tips">
+    <h2>Safety Tips</h2>
+    <ul>
+      <li>Stay calm.</li>
+      <li>Call for help using the numbers above.</li>
+      <li>Apply first aid if necessary.</li>
+    </ul>
+  </section>
+
+  <!-- Feedback Section -->
+  <section id="feedback">
+  <h2>Feedback / Report</h2>
+  <form id="feedback-form">
+    <input type="text" id="name" placeholder="Your Name (optional)">
+    <textarea id="message" rows="4" placeholder="Message or report" required></textarea>
+    <button type="submit">Submit Feedback</button>
+  </form>
+  <div id="feedbackList"></div>
+</section>
+
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© <span id="year"></span> HelpNow — Project for United International University</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script>
+    // Auto update year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
